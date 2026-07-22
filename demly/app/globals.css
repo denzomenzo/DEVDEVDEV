@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #0b1220;
+}
+
+/* Signature element: the "block search" bar echoes the DEMLY logo's
+   letter-tile motif — each search field is a discrete blue tile that
+   locks together, mirroring the wordmark rather than a generic pill input. */
+.tile-field {
+  background: #1e6fd9;
+  border-radius: 6px;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+.tile-field:focus-within {
+  background: #144f9e;
+}
+
+.tile-divider {
+  width: 1px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
